@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef1f3e33_98b7d1dc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1141154
+      },
+      "writtenOn": "2024-04-29T17:50:01Z",
+      "side": 1,
+      "message": "LGTM\n\nHow does it work with reviews in this rep? Can anyone LGTM?",
+      "revId": "a40818180a1afe25920a2fbac76d76fb11221343",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
